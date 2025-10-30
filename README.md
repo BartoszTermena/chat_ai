@@ -22,6 +22,8 @@ If you want to create a test user, run the following command in your terminal:
 npx tsx prisma/seed.ts
 
 This will execute the seed script and insert a predefined test user into your database. 
+test@example.com
+password123
 
 To view all users currently stored in the database, use:
 

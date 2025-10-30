@@ -7,6 +7,8 @@ Install packages
 ```bash
 npm install
 
+npx prisma generate
+
 ## API KEYS
 To make app work properly, you need to add your API keys to the .env file:
 
